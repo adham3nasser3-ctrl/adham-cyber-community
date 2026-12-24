@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADHAM CYBER COMMUNITY</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080808;color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;
+align-items:center;border-bottom:1px solid #292929}
+.logo{color:#ff2020;font-size:22px;font-weight:bold}
+nav a{color:#ddd;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{text-align:center;padding:100px 20px 80px;
+background:radial-gradient(ellipse at center,#390909 0%,#080808 65%)}
+.hero h1{font-size:clamp(30px,6vw,55px);margin-bottom:20px}
+.hero h1 span{color:#ff2525}
+.hero p{color:#aaa;font-size:17px;line-height:2}
+.btn{display:inline-block;margin-top:30px;background:#d71920;
+color:white;padding:14px 30px;text-decoration:none;border-radius:5px}
+section{padding:55px 7%}
+section h2{text-align:center;margin-bottom:35px}
+section h2 span{color:#ff2525}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#121212;border:1px solid #292929;padding:27px;border-radius:9px}
+.card h3{color:#ff3030;margin-bottom:13px}
+.card p{color:#aaa;line-height:1.8;font-size:14px}
+footer{text-align:center;padding:25px;color:#777;border-top:1px solid #292929}
+@media(max-width:600px){header{flex-direction:column;gap:18px}nav a{margin:0 5px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ADHAM CYBER</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#academy">الأكاديمية</a>
+<a href="#community">المجتمع</a>
+<a href="#about">من نحن</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>مرحباً بك في <span>ADHAM CYBER</span></h1>
+<p>مجتمع المعرفة والأمن السيبراني والتكنولوجيا</p>
+<p>تعلم، اكتشف، وطور مهاراتك الرقمية بطريقة آمنة وقانونية.</p>
+<a class="btn" href="#academy">اكتشف المجتمع</a>
+</div>
+
+<section id="academy">
+<h2>الأكاديمية <span>السيبرانية</span></h2>
+<div class="cards">
+<div class="card"><h3>OSINT</h3><p>تعلم جمع المعلومات من المصادر المفتوحة وتحليلها بشكل قانوني.</p></div>
+<div class="card"><h3>NETWORKING</h3><p>اكتشف أساسيات الشبكات وكيفية عمل الإنترنت.</p></div>
+<div class="card"><h3>WEB SECURITY</h3><p>تعرف على حماية المواقع وأساسيات أمن تطبيقات الويب.</p></div>
+<div class="card"><h3>PROGRAMMING</h3><p>ابدأ رحلتك في البرمجة وتطوير أدواتك الخاصة.</p></div>
+</div>
+</section>
+
+<section id="community">
+<h2>مجتمع <span>ADHAM</span></h2>
+<div class="cards">
+<div class="card"><h3>شارك معرفتك</h3><p>مكان لتبادل المعرفة والأفكار التقنية.</p></div>
+<div class="card"><h3>تعلم مع الآخرين</h3><p>اكتشف مجالات جديدة وطور مهاراتك.</p></div>
+<div class="card"><h3>الأمان أولاً</h3><p>نلتزم بالتعلم الأخلاقي والاستخدام القانوني للتكنولوجيا.</p></div>
+</div>
+</section>
+
+<section id="about">
+<h2>عن <span>المجتمع</span></h2>
+<p style="text-align:center;color:#aaa;line-height:2">
+ADHAM CYBER COMMUNITY — مجتمع عربي يهتم بالتعلم والتطوير في الأمن السيبراني والبرمجة والتكنولوجيا.
+</p>
+</section>
+
+<footer>© 2026 ADHAM CYBER COMMUNITY | جميع الحقوق محفوظة</footer>
+</body>
+</html>
